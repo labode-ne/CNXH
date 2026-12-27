@@ -206,6 +206,8 @@ const PLAN=[
 ];
 let S={done:{},score:{},ans:{},mine:{}};
 try{S=Object.assign(S,JSON.parse(localStorage.getItem("cnxh")||"{}"))}catch(e){}
+ if(!S.bg)S.bg={url:"1798377715164.png",color:"#fff7ea"};
+
 const save=()=>{try{localStorage.setItem("cnxh",JSON.stringify(S))}catch(e){}};
 const $=id=>document.getElementById(id);
 const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
